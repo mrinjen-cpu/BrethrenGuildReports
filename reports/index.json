@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261216-172624-05d2",
+      "title": "Thiela Bronn",
+      "commanders": [
+        "Thiela Bronn"
+      ],
+      "guild": {
+        "id": "4D2845F7-C7F8-E811-81A8-CD1049069AE5",
+        "name": "Winters Hearth",
+        "tag": "Home"
+      },
+      "dateStart": "2026-12-17T01:26:24.000Z",
+      "dateEnd": "2026-12-17T02:10:45.362Z",
+      "dateLabel": "12/16/2026, 5:26:24 PM - 12/16/2026, 6:10:45 PM",
+      "url": "https://mrinjen-cpu.github.io/BrethrenGuildReports/?report=20261216-172624-05d2",
+      "publishedBy": "mrinjen-cpu",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Blue Borderlands",
+            "value": 26,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 23,
+        "avgEnemySize": 24
+      }
+    },
+    {
       "id": "20261210-171341-4lkd",
       "title": "Thiela Bronn",
       "commanders": [
