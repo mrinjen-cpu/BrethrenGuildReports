@@ -9,6 +9,41 @@
   },
   "entries": [
     {
+      "id": "20261222-182706-3vdl",
+      "title": "Rivan Hypnos, Warsworn Immortal",
+      "commanders": [
+        "Rivan Hypnos",
+        "Warsworn Immortal"
+      ],
+      "guild": {
+        "id": "DFCC36EA-31D3-EB11-81AC-95DFE50946EB",
+        "name": "Immortals of the Mîsts",
+        "tag": "IoM"
+      },
+      "dateStart": "2026-12-23T02:27:06.000Z",
+      "dateEnd": "2026-12-23T03:30:45.877Z",
+      "dateLabel": "12/22/2026, 6:27:06 PM - 12/22/2026, 7:30:45 PM",
+      "url": "https://mrinjen-cpu.github.io/BrethrenGuildReports/?report=20261222-182706-3vdl",
+      "publishedBy": "mrinjen-cpu",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Blue Borderlands",
+            "value": 30,
+            "color": "#3b82f6"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 11,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 17,
+        "avgEnemySize": 31
+      }
+    },
+    {
       "id": "20261221-170534-vlpd",
       "title": "Rivan Hypnos",
       "commanders": [
