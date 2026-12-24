@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261223-170521-fp8m",
+      "title": "Thiela Bronn",
+      "commanders": [
+        "Thiela Bronn"
+      ],
+      "guild": {
+        "id": "4D2845F7-C7F8-E811-81A8-CD1049069AE5",
+        "name": "Winters Hearth",
+        "tag": "Home"
+      },
+      "dateStart": "2026-12-24T01:05:21.000Z",
+      "dateEnd": "2026-12-24T02:07:37.546Z",
+      "dateLabel": "12/23/2026, 5:05:21 PM - 12/23/2026, 6:07:37 PM",
+      "url": "https://mrinjen-cpu.github.io/BrethrenGuildReports/?report=20261223-170521-fp8m",
+      "publishedBy": "mrinjen-cpu",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 17,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 8,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 23,
+        "avgEnemySize": 31
+      }
+    },
+    {
       "id": "20261222-182706-3vdl",
       "title": "Rivan Hypnos, Warsworn Immortal",
       "commanders": [
