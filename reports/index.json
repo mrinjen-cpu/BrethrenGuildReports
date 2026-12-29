@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261228-182652-nuwr",
+      "title": "Warsworn Immortal",
+      "commanders": [
+        "Warsworn Immortal"
+      ],
+      "guild": {
+        "id": "DFCC36EA-31D3-EB11-81AC-95DFE50946EB",
+        "name": "Immortals of the Mîsts",
+        "tag": "IoM"
+      },
+      "dateStart": "2026-12-29T02:26:52.000Z",
+      "dateEnd": "2026-12-29T03:13:38.215Z",
+      "dateLabel": "12/28/2026, 6:26:52 PM - 12/28/2026, 7:13:38 PM",
+      "url": "https://mrinjen-cpu.github.io/BrethrenGuildReports/?report=20261228-182652-nuwr",
+      "publishedBy": "mrinjen-cpu",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 65,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 12,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 15,
+        "avgEnemySize": 21
+      }
+    },
+    {
       "id": "20261227-171858-b594",
       "title": "Thiela Bronn",
       "commanders": [
