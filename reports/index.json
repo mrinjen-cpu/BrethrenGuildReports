@@ -9,6 +9,41 @@
   },
   "entries": [
     {
+      "id": "20261229-180928-h6hk",
+      "title": "Arkelaine, Warsworn Immortal",
+      "commanders": [
+        "Arkelaine",
+        "Warsworn Immortal"
+      ],
+      "guild": {
+        "id": "DFCC36EA-31D3-EB11-81AC-95DFE50946EB",
+        "name": "Immortals of the Mîsts",
+        "tag": "IoM"
+      },
+      "dateStart": "2026-12-30T02:09:28.000Z",
+      "dateEnd": "2026-12-30T03:12:38.007Z",
+      "dateLabel": "12/29/2026, 6:09:28 PM - 12/29/2026, 7:12:38 PM",
+      "url": "https://mrinjen-cpu.github.io/BrethrenGuildReports/?report=20261229-180928-h6hk",
+      "publishedBy": "mrinjen-cpu",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 39,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 16,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 17,
+        "avgEnemySize": 19
+      }
+    },
+    {
       "id": "20261228-182652-nuwr",
       "title": "Warsworn Immortal",
       "commanders": [
