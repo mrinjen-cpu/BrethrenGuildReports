@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261230-170839-4t84",
+      "title": "Rivan Hypnos",
+      "commanders": [
+        "Rivan Hypnos"
+      ],
+      "guild": {
+        "id": "4D2845F7-C7F8-E811-81A8-CD1049069AE5",
+        "name": "Winters Hearth",
+        "tag": "Home"
+      },
+      "dateStart": "2026-12-31T01:08:39.000Z",
+      "dateEnd": "2026-12-31T01:54:43.159Z",
+      "dateLabel": "12/30/2026, 5:08:39 PM - 12/30/2026, 5:54:43 PM",
+      "url": "https://mrinjen-cpu.github.io/BrethrenGuildReports/?report=20261230-170839-4t84",
+      "publishedBy": "mrinjen-cpu",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Blue Borderlands",
+            "value": 43,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 26,
+        "avgEnemySize": 44
+      }
+    },
+    {
       "id": "20261229-180928-h6hk",
       "title": "Arkelaine, Warsworn Immortal",
       "commanders": [
